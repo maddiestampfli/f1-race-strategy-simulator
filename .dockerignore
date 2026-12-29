@@ -1,0 +1,13 @@
+.venv/
+venv/
+.git/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/cache/fastf1/*
+!data/cache/fastf1/.gitkeep
+data/cache/openf1/*
+!data/cache/openf1/.gitkeep
+.env
+*.log
+.DS_Store

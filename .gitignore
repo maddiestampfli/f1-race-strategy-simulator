@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local data caches (regenerated automatically)
+data/cache/fastf1/*
+!data/cache/fastf1/.gitkeep
+data/cache/openf1/*
+!data/cache/openf1/.gitkeep
+
+# Secrets & local env
+.env
+.env.local
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+.vscode/settings.json
