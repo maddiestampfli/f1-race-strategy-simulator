@@ -1,11 +1,14 @@
 # PitWall — Formula 1 Race Strategy Simulator
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-E10600?logo=streamlit&logoColor=white)](https://pitwall-f1-strategy.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.12%2B%20%7C%203.14-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Port%208502-FF4B4B?logo=streamlit&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive-3F4F75?logo=plotly&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Tests-22%20Passing%20(84%25%20cov)-22C55E?logo=pytest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+**[Launch Live PitWall App →](https://pitwall-f1-strategy.streamlit.app/)**
 
 > **Independent Educational & Analytical Tool:** PitWall does not reproduce proprietary Formula 1 team strategy software and is not affiliated with Formula 1, the FIA, or any constructor. Historical race data loaded from FastF1/OpenF1 is strictly separated from simulated outcomes, estimated parameters, and offline synthetic fixtures.
 
@@ -86,7 +89,7 @@ pip install -r requirements.txt
 streamlit run app.py --server.port 8502
 ```
 
-Open **`http://localhost:8502`** (configured via `.streamlit/config.toml`).
+Open **`http://localhost:8502`** (use `--server.port 8502` locally so PitWall never conflicts with another Streamlit app on `8501`; `.streamlit/config.toml` leaves the port unset for cloud deployment compatibility).
 
 ### Run via Docker
 
