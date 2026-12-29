@@ -125,7 +125,7 @@ with st.sidebar:
             st.session_state.params_source = "Default physical estimates"
             st.rerun()
 
-    st.caption(f"Port `8502` · Independent educational tool")
+    st.caption("Independent educational tool")
 
 # ---------------------------------------------------------------------------
 # Multipage Navigation (7 Required Engineering Pages)
